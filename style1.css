@@ -1,0 +1,35 @@
+body {
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    color: #333;
+    line-height: 1.7;
+}
+h1 {
+    color: #0f766e;
+    font-size: 2.5rem;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #0369a1;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+a {
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #0f766e;
+    text-decoration: underline;
+}
